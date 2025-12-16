@@ -1,0 +1,12 @@
+.container {
+  padding: 0;
+}
+
+.title {
+  font-size: 32px;
+  margin-bottom: 16px;
+}
+
+.text {
+  color: #555;
+}
